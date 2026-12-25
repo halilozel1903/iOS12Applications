@@ -6,7 +6,9 @@ A small slider game for iPhone and iPad, written in Swift with UIKit. The app pi
 
 The repository started as an iOS 12 exercise. The app now uses the current iOS SDK.
 
-<!-- shots -->
+| Move the slider | Result |
+| :---: | :---: |
+| <img src="docs/screenshots/game.png" width="220" alt="Move the slider"> | <img src="docs/screenshots/result.png" width="220" alt="Result"> |
 
 ## Scoring
 
