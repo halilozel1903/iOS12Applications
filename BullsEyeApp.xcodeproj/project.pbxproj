@@ -8,8 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		9FCCB5F9218F8B0F00DE5521 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FCCB5F8218F8B0F00DE5521 /* AppDelegate.swift */; };
+		F9B7F964E793043CD4907CE6 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51EEA4556E177B8937F468A /* Game.swift */; };
 		9FCCB5FB218F8B0F00DE5521 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FCCB5FA218F8B0F00DE5521 /* ViewController.swift */; };
-		9FCCB5FE218F8B0F00DE5521 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FCCB5FC218F8B0F00DE5521 /* Main.storyboard */; };
 		9FCCB600218F8B1100DE5521 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9FCCB5FF218F8B1100DE5521 /* Assets.xcassets */; };
 		9FCCB603218F8B1100DE5521 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FCCB601218F8B1100DE5521 /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
@@ -17,8 +17,8 @@
 /* Begin PBXFileReference section */
 		9FCCB5F5218F8B0F00DE5521 /* BullsEyeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BullsEyeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9FCCB5F8218F8B0F00DE5521 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C51EEA4556E177B8937F468A /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
 		9FCCB5FA218F8B0F00DE5521 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		9FCCB5FD218F8B0F00DE5521 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9FCCB5FF218F8B1100DE5521 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9FCCB602218F8B1100DE5521 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		9FCCB604218F8B1100DE5521 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -55,8 +55,8 @@
 			isa = PBXGroup;
 			children = (
 				9FCCB5F8218F8B0F00DE5521 /* AppDelegate.swift */,
+				C51EEA4556E177B8937F468A /* Game.swift */,
 				9FCCB5FA218F8B0F00DE5521 /* ViewController.swift */,
-				9FCCB5FC218F8B0F00DE5521 /* Main.storyboard */,
 				9FCCB5FF218F8B1100DE5521 /* Assets.xcassets */,
 				9FCCB601218F8B1100DE5521 /* LaunchScreen.storyboard */,
 				9FCCB604218F8B1100DE5521 /* Info.plist */,
@@ -91,7 +91,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1010;
-				LastUpgradeCheck = 1010;
+				LastUpgradeCheck = 2700;
 				ORGANIZATIONNAME = "Halil Özel";
 				TargetAttributes = {
 					9FCCB5F4218F8B0F00DE5521 = {
@@ -124,7 +124,6 @@
 			files = (
 				9FCCB603218F8B1100DE5521 /* LaunchScreen.storyboard in Resources */,
 				9FCCB600218F8B1100DE5521 /* Assets.xcassets in Resources */,
-				9FCCB5FE218F8B0F00DE5521 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,20 +136,13 @@
 			files = (
 				9FCCB5FB218F8B0F00DE5521 /* ViewController.swift in Sources */,
 				9FCCB5F9218F8B0F00DE5521 /* AppDelegate.swift in Sources */,
+				F9B7F964E793043CD4907CE6 /* Game.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		9FCCB5FC218F8B0F00DE5521 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				9FCCB5FD218F8B0F00DE5521 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		9FCCB601218F8B1100DE5521 /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -213,7 +205,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -268,7 +260,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -291,7 +283,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.BullsEyeApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -309,7 +301,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.BullsEyeApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
